@@ -4,7 +4,7 @@ An open-source Python Telegram AI Agent bot powered by **Groq** (fast LLM infere
 
 ## Features
 
-- **Fast AI Responses:** Powered by Groq LLM inference (`llama-3.3-70b-versatile` by default, configurable via environment variables).
+- **Fast AI Responses:** Powered by Groq LLM inference (`openai/gpt-oss-120b` by default, configurable via environment variables).
 - **Live Web Search (`/search`):** Uses Tavily to fetch up-to-date web results and synthesizes concise answers with sources.
 - **Non-Blocking Async Architecture:** Built on `python-telegram-bot` v20+ with threaded I/O offloading via `asyncio.to_thread`.
 - **Free-Tier Hosting Ready:** Runs an embedded Flask health-check endpoint (`/`) in a background daemon thread so platforms requiring an open HTTP port (such as Render Free Web Services) can host a polling bot seamlessly.
